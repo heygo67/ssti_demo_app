@@ -7,6 +7,6 @@ class PagesController < ApplicationController
   def result
     @user_input = params[:input]
     @user = User.first  # for demo purposes, just use the first user
-    render inline: "<%= #{@user_input} %>"
+    render :result  # use result.html.haml
   end
 end
