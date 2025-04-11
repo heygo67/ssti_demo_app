@@ -1,0 +1,9 @@
+%h1 SSTI Demo
+
+= form_with url: "/result", method: :post do |form|
+  = form.label :input, "Enter something:"
+  %br/
+  = form.text_field :input
+  %br/
+  %br/
+  = form.submit "Submit"
